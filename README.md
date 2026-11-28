@@ -22,7 +22,19 @@ Works with Wolfo, Ezmir, Yama, Gridiron, Meilu, Sholstim and Liala. Made for gam
 
 Want it gone? Just delete `BepInEx\plugins\HelixMonsterPlay`.
 
-There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page): a small app to play, switch mods on and off, install or update mods by dropping their zip on it, and change their settings without digging through files. It works for any BepInEx mod, not just this one.
+### Linux
+
+The Linux version of the game doesn't come with BepInEx, so there's a separate download that has it.
+
+1. [Download the Linux version](https://github.com/Mewsername/HelixMonsterPlay/releases/latest/download/HelixMonsterPlay-Linux.zip).
+2. Unzip it into your game folder (the one with `HelixFTW.x86_64`). If you already put BepInEx in there yourself, let it overwrite.
+3. Start the game with `./run_bepinex.sh` from that folder instead of `HelixFTW.x86_64`. If you start it from Steam as a non-Steam game, set its launch options to `./run_bepinex.sh %command%`.
+
+If the mod doesn't show up, run `chmod +x run_bepinex.sh` once, and send me `BepInEx/LogOutput.log`.
+
+Playing the Windows version through Proton or Wine works too: use the normal download and add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to the launch options.
+
+There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page): a small app to play, switch mods on and off, install or update mods by dropping their zip on it, and change their settings without digging through files. It works for any BepInEx mod, not just this one. It's Windows only.
 
 ## Controls
 
@@ -66,6 +78,7 @@ There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page)
 
 Good to know:
 
+- Windows and Linux players can play together, through Steam or with a join code.
 - Steam will say you're playing "Spacewar" while the game is open. That's normal, the mod borrows Valve's free test app for Steam online play. Invites come from inside the game, not from Steam's chat. You can turn Steam off with `UseSteam = false` in the config.
 - Code not working? Some routers don't allow opening ports automatically, and some internet providers share one address between lots of people. The lobby tells you if that happens. Use Steam instead, or a Tailscale / ZeroTier / Hamachi network. Windows might also ask to let the game through the firewall the first time you host, just allow it.
 - It's one friend at a time, and the connection isn't encrypted, so only play with people you know.
@@ -99,4 +112,4 @@ The config file `BepInEx\config\com.monsterplay.helixftw.cfg` shows up after the
 
 Helix: Feed The World is made by Serkular, Alsnapz and Crebalt. No game files are included here, and please don't sell or reupload the game.
 
-Uses BepInEx and HarmonyX. The Steam stuff uses [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET) (MIT, license included) and Valve's steam_api64.dll.
+Uses BepInEx and HarmonyX (the Linux download includes BepInEx, LGPL-2.1). The Steam stuff uses [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET) (MIT, license included) and Valve's steam_api64.dll / libsteam_api.so.
