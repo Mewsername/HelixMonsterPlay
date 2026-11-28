@@ -74,7 +74,7 @@ There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page)
    - **Steam** (easiest, you both need Steam open): the host picks **Host** and who they want to play, then invites their friend from the lobby. The invite pops up in the friend's game (they need it open with the mod); they click **Join**, or go to **Steam > Join**.
    - **Join code** (no Steam): the host picks **Host** and the mod opens the port on their router by itself. The lobby shows a code with a **Copy** button. The friend goes to **Join code > Join** and pastes it.
 3. In the lobby you can chat, the host picks the stage and can swap roles. The friend hits **Ready**, the host hits **Start**.
-4. During the fight, Enter opens the chat. When the host goes back to the menu, you both end up in the lobby again.
+4. During the fight, Enter opens the chat. Whatever the monster player types also shows up in the game's dialogue box, as if the monster were talking (with its portrait for Sholstim, Meilu and Gridiron). When the host goes back to the menu, you both end up in the lobby again.
 
 Good to know:
 
@@ -99,7 +99,7 @@ The config file `BepInEx\config\com.monsterplay.helixftw.cfg` shows up after the
 - `WalkSpeedMultiplier`: makes the monster walk faster than its slow stalk
 - `CameraDistanceMultiplier`: how far the camera sits from the monster
 - `SwapVictoryText`: Victory / Game Over from the monster's point of view
-- `Online`: your name, the port, and whether to use Steam
+- `Online`: your name, the port, whether to use Steam, and `MonsterChatInDialogueBox` to show the monster player's chat in the dialogue box
 
 ## Known issues
 
