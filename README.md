@@ -59,6 +59,8 @@ There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page)
 
 **Carrying Helix:** some monsters carry Helix somewhere, like Yama taking it to her den. You do the walking. A purple light marks the spot, just stand on it.
 
+**Sholstim lying down:** pick **Lie down** from the move list and he curls up. While he lies there, **1** rolls him over for belly rubs and **2** opens his maw, and Helix gets his usual reactions when it pets him. When Helix rubs his belly you can wiggle happily, pull Helix into a cuddle, gobble it up or let it go (R), depending on his mood. WASD always gets him back up, with his own stand-up animation.
+
 ## The AI Helix
 
 - It watches your attacks (where they hit and when) and learns to get out of their way: a step back when that's enough, a roll to where the hit won't land when it isn't, and never into a wall or off a ledge.
@@ -86,6 +88,7 @@ Good to know:
 - Went back to the menu by accident? Hit **Rejoin the fight** in the lobby.
 - If your friend leaves or their connection drops, your lobby stays open so they can join again. Meanwhile the AI takes over their character.
 - Lock-on doesn't work for a friend playing Helix.
+- Whoever plays Helix sees the monster's dialogue and their own pet/attack mode, and Sholstim's lying moves and belly rubs work whichever of you hosts.
 
 ## Settings
 
