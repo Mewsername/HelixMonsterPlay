@@ -28,11 +28,11 @@ The Linux version of the game doesn't come with BepInEx, so there's a separate d
 
 1. [Download the Linux version](https://github.com/Mewsername/HelixMonsterPlay/releases/latest/download/HelixMonsterPlay-Linux.zip).
 2. Unzip it into your game folder (the one with `HelixFTW.x86_64`). If you already put BepInEx in there yourself, let it overwrite.
-3. Start the game with `./run_bepinex.sh` from that folder instead of `HelixFTW.x86_64`. If you start it from Steam as a non-Steam game, set its launch options to `./run_bepinex.sh %command%`.
+3. Start the game with `./run_bepinex.sh` from that folder instead of `HelixFTW.x86_64`. If you added the game to Steam as a non-Steam game, set its launch options to `./run_bepinex.sh %command%`.
 
 If the mod doesn't show up, run `chmod +x run_bepinex.sh` once, and send me `BepInEx/LogOutput.log`.
 
-Playing the Windows version through Proton or Wine works too: use the normal download and add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to the launch options.
+Running the Windows version through Proton or Wine works too: use the normal download and set `WINEDLLOVERRIDES="winhttp=n,b"` (as a Steam launch option: `WINEDLLOVERRIDES="winhttp=n,b" %command%`).
 
 There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page): a small app to play, switch mods on and off, install or update mods by dropping their zip on it, and change their settings without digging through files. It works for any BepInEx mod, not just this one. It's Windows only.
 
