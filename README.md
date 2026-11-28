@@ -11,7 +11,7 @@ Full intro with screenshots: https://mewsername.github.io/HelixMonsterPlay/
 - **Play as the monster:** you vs an AI Helix that circles you, dodges, learns your attacks, and gets scared or friendly depending on how you treat it.
 - **Play online:** grab a friend. One of you is Helix, the other is the monster, each on your own PC. There's a lobby, chat, and you can join through Steam or with a short code.
 
-Works with Wolfo, Ezmir, Yama, Gridiron, Meilu and Sholstim.
+Works with Wolfo, Ezmir, Yama, Gridiron, Meilu, Sholstim and Liala. Made for game version 0.7.1 (the Liala update).
 
 ## Install
 
