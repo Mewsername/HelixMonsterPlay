@@ -85,7 +85,6 @@ Good to know:
 - Code not working? Some routers don't allow opening ports automatically, and some internet providers share one address between lots of people. The lobby tells you if that happens. Use Steam instead, or a Tailscale / ZeroTier / Hamachi network. Windows might also ask to let the game through the firewall the first time you host, just allow it.
 - It's one friend at a time, and the connection isn't encrypted, so only play with people you know.
 - When the host starts a fight, their game waits until you've finished loading, so nobody gets a head start.
-- Pausing pauses the game for both of you, and the pause screen says who paused it. Either of you can resume.
 - Went back to the menu by accident? Hit **Rejoin the fight** in the lobby.
 - If your friend leaves or their connection drops, your lobby stays open so they can join again. Meanwhile the AI takes over their character.
 - Lock-on doesn't work for a friend playing Helix.
