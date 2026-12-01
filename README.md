@@ -11,14 +11,13 @@ Full intro with screenshots: https://mewsername.github.io/HelixMonsterPlay/
 - **Play as the monster:** you vs an AI Helix that circles you, dodges, learns your attacks, and gets scared or friendly depending on how you treat it.
 - **Play online:** grab a friend. One of you is Helix, the other is the monster, each on your own PC. There's a lobby, chat, and you can join through Steam or with a short code.
 
-Works with Wolfo, Ezmir, Yama, Gridiron, Meilu, Sholstim and Liala. Made for game version 0.7.1 (the Liala update).
+Works with Wolfo, Ezmir, Yama, Gridiron, Meilu, Sholstim and Liala. Made for game version 0.7.2.
 
 ## Install
 
 1. [Download the mod](https://github.com/Mewsername/HelixMonsterPlay/releases/latest/download/HelixMonsterPlay.zip).
-2. Run the game once. It already comes with BepInEx, so you don't need anything else.
-3. Unzip it into your game folder (the one with `HelixFTW.exe`).
-4. Start the game and click past the 18+ notice and the title screen. You'll see **Mode** and **Play online** in the main menu.
+2. Unzip it into your game folder (the one with `HelixFTW.exe`). The game's 0.7.2 download doesn't include BepInEx anymore, so the mod brings it along.
+3. Start the game and click past the 18+ notice and the title screen. You'll see **Mode** and **Play online** in the main menu.
 
 Want it gone? Just delete `BepInEx\plugins\HelixMonsterPlay`.
 
@@ -26,7 +25,7 @@ Want it gone? Just delete `BepInEx\plugins\HelixMonsterPlay`.
 
 The Linux version of the game doesn't come with BepInEx, so there's a separate download that has it.
 
-1. [Download the Linux version](https://github.com/Mewsername/HelixMonsterPlay/releases/latest/download/HelixMonsterPlay-Linux.zip).
+1. [Download the Linux version](https://github.com/Mewsername/HelixMonsterPlay/releases/latest/download/HelixMonsterPlay_Linux.zip).
 2. Unzip it into your game folder (the one with `HelixFTW.x86_64`). If you already put BepInEx in there yourself, let it overwrite.
 3. Start the game with `./run_bepinex.sh` from that folder instead of `HelixFTW.x86_64`. If you added the game to Steam as a non-Steam game, set its launch options to `./run_bepinex.sh %command%`.
 
@@ -34,7 +33,7 @@ If the mod doesn't show up, run `chmod +x run_bepinex.sh` once, and send me `Bep
 
 Running the Windows version through Proton or Wine works too: use the normal download and set `WINEDLLOVERRIDES="winhttp=n,b"` (as a Steam launch option: `WINEDLLOVERRIDES="winhttp=n,b" %command%`).
 
-There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page): a small app to play, switch mods on and off, install or update mods by dropping their zip on it, and change their settings without digging through files. It works for any BepInEx mod, not just this one. It's Windows only.
+There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page): a small app to play, switch mods on and off, install or update mods by dropping their zip on it, and change their settings without digging through files. It works for any BepInEx mod, not just this one. It's Windows only. If your game doesn't have BepInEx (0.7.2 doesn't come with it anymore), it installs it along with the mod. That needs Mod Manager 1.2.0 or newer, so grab the new one from the releases page.
 
 ## Controls
 
@@ -58,6 +57,8 @@ There's also **Helix Mod Manager** (`HelixModManager.exe`, on the releases page)
 **Pushing back:** tap W/A/S/D toward an arrow that takes Helix deeper (or finishes) to fill it, like Helix does with its arrows. Each tap also drags back the escape arrow Helix is pushing, and each of Helix's struggles drags yours back, so it's a tug of war. Hold Shift to push the please arrows instead.
 
 **Carrying Helix:** some monsters carry Helix somewhere, like Yama taking it to her den. You do the walking. A purple light marks the spot, just stand on it.
+
+**Liala's pool:** Liala starts in her pool and stays there until you move, which gets her out. While she's in the pool, **1** grabs Helix when it's right next to you and **2** drinks the wine, but only once Helix has brought it to you. With the wine in hand you can take a sip or put it down. Holding Helix in the pool you can swallow it, and in your belly you can rise up for some more wine (again only if Helix brought some). **R** always lets Helix go. **Go to your pool** in the move list walks you back, and after winning she goes back on her own.
 
 **Sholstim lying down:** pick **Lie down** from the move list and he curls up. While he lies there, **1** rolls him over for belly rubs and **2** opens his maw, and Helix gets his usual reactions when it pets him. When Helix rubs his belly you can wiggle happily, pull Helix into a cuddle, gobble it up or let it go (R), depending on his mood. WASD always gets him back up, with his own stand-up animation.
 
